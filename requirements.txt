@@ -1,0 +1,8 @@
+django
+mysqlclient
+requests
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+Pillow
+drf-spectacular

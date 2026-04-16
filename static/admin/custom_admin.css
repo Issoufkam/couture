@@ -1,0 +1,304 @@
+/* Thème personnalisé pour l'administration Mon Couturier */
+html, body {
+    background: linear-gradient(135deg, #12283a 0%, #1f4f7a 55%, #68a0cf 100%);
+    color: #f8fafc;
+}
+
+#header, #header-logo, #user-tools {
+    background: rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+#branding h1#site-name a {
+    color: #f8fafc;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+#site-name a:hover {
+    color: #bae6fd;
+}
+
+#content-main, .module, .dashboard-welcome, .app-list, .module h2, .dash-module {
+    background: rgba(255,255,255,0.95);
+    color: #0f172a;
+    border-radius: 20px;
+    box-shadow: 0 22px 60px rgba(15, 23, 42, 0.15);
+}
+
+.dashboard-welcome {
+    padding: 22px 28px;
+    margin-bottom: 24px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.dashboard-welcome h2 {
+    margin-top: 0;
+    font-size: 1.75rem;
+    color: #0f172a;
+}
+
+.dashboard-welcome p {
+    margin: 0.65rem 0 0;
+    color: #334155;
+}
+
+.app-list .module, .module .module caption, .grp-module {
+    border: none;
+}
+
+.group module {
+    border-radius: 18px;
+}
+
+.module caption {
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #0f172a;
+}
+
+#content-main h1, #content-main h2, #content-main h3, #content-main h4 {
+    color: #0f172a;
+}
+
+.dashboard-module .module h2, .module h2, .module caption {
+    color: #0f172a;
+}
+
+.footer, .breadcrumbs, .app-list .module th, .app-list .module td {
+    color: #475569;
+}
+
+#changelist-form .action-counter {
+    color: #0f172a;
+}
+
+a, a:visited {
+    color: #0f6366;
+}
+
+a:hover {
+    color: #1d4ed8;
+}
+
+fieldset.module.aligned {
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background: #f8fafc;
+}
+
+fieldset.module.aligned > h2 {
+    background: #eef2ff;
+    color: #0f172a;
+    padding: 10px 14px;
+    border-radius: 14px 14px 0 0;
+}
+
+.submit-row input, .submit-row a, .button {
+    background-color: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 10px 18px;
+}
+
+.submit-row input:hover, .submit-row a:hover, .button:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+/* Table styling */
+#changelist table {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+#changelist table th {
+    background: linear-gradient(135deg, #eef2ff 0%, #f0f9ff 100%);
+    color: #0f172a;
+    font-weight: 700;
+    border: 1px solid rgba(15, 23, 42, 0.1);
+}
+
+#changelist table td {
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    padding: 12px 14px;
+}
+
+#changelist table tbody tr:hover {
+    background: #f8fafc;
+}
+
+#changelist table tbody tr:nth-child(odd) {
+    background: rgba(15, 23, 42, 0.02);
+}
+
+/* Search and filter styles */
+.grp-form-wrapper h2 {
+    color: #0f172a;
+    font-weight: 700;
+}
+
+.module form h2 {
+    background: #eef2ff;
+    color: #0f172a;
+    padding: 10px 14px;
+    border-radius: 8px;
+}
+
+#id_search {
+    border-radius: 8px;
+    border: 1px solid rgba(15, 23, 42, 0.15);
+    padding: 10px 14px;
+}
+
+/* Changelist options */
+.changelist-options {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Related lookups */
+.related-lookup {
+    border-radius: 8px;
+    border: 1px solid rgba(15, 23, 42, 0.15);
+    background: white;
+}
+
+/* Messages styling */
+.messagelist {
+    list-style: none;
+    padding: 0;
+}
+
+.messagelist li {
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    border-left: 4px solid #3b82f6;
+}
+
+.messagelist .success {
+    background: #f0fdf4;
+    border-left-color: #10b981;
+    color: #065f46;
+}
+
+.messagelist .warning {
+    background: #fffbeb;
+    border-left-color: #f59e0b;
+    color: #78350f;
+}
+
+.messagelist .error {
+    background: #fef2f2;
+    border-left-color: #ef4444;
+    color: #7f1d1d;
+}
+
+/* Date and time inputs */
+.vDateInput, .vTimeInput, .vTimeField {
+    border-radius: 8px;
+    border: 1px solid rgba(15, 23, 42, 0.15);
+    padding: 8px 12px;
+}
+
+/* Select fields */
+select {
+    border-radius: 8px;
+    border: 1px solid rgba(15, 23, 42, 0.15);
+    padding: 8px 12px;
+    background: white;
+}
+
+/* Textarea */
+textarea {
+    border-radius: 8px;
+    border: 1px solid rgba(15, 23, 42, 0.15);
+    padding: 10px 12px;
+}
+
+/* Filter sidebar */
+#changelist-filter {
+    background: #f8fafc;
+    border-radius: 12px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+#changelist-filter h2 {
+    background: linear-gradient(135deg, #eef2ff 0%, #f0f9ff 100%);
+    color: #0f172a;
+    padding: 12px 16px;
+    border-radius: 10px 10px 0 0;
+    font-weight: 700;
+}
+
+#changelist-filter ul {
+    list-style: none;
+}
+
+#changelist-filter li {
+    border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+    padding: 8px 12px;
+}
+
+#changelist-filter a {
+    color: #0f6366;
+    text-decoration: none;
+}
+
+#changelist-filter a:hover {
+    color: #1d4ed8;
+}
+
+/* Pagination */
+.pagination a, .pagination span {
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.pagination a {
+    background: #eef2ff;
+    color: #0f6366;
+}
+
+.pagination a:hover {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.pagination span.current {
+    background: #2563eb;
+    color: white;
+}
+
+/* Actions */
+#changelist_form .action-checkbox {
+    margin: 0 8px;
+}
+
+#changelist_form .actions {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    #changelist {
+        margin: 0;
+    }
+
+    #changelist-filter {
+        display: block;
+        margin-top: 20px;
+    }
+}
+

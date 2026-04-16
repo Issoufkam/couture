@@ -1,0 +1,143 @@
+{% extends "admin/index.html" %}
+{% load i18n %}
+{% load static %}
+
+{% block extrastyle %}
+<link rel="stylesheet" type="text/css" href="{% static 'admin/dashboard.css' %}">
+{{ block.super }}
+{% endblock %}
+
+{% block content_title %}
+Tableau de bord - Mon Couturier
+{% endblock %}
+
+{% block content %}
+<div class="dashboard-welcome">
+    <h2>Bienvenue sur Mon Couturier</h2>
+    <p>Administration claire et élégante pour gérer vos commandes, ateliers, paiements et utilisateurs.</p>
+</div>
+
+<div class="dashboard-grid">
+    <!-- Statistiques principales -->
+    <div class="stats-row">
+        <div class="stat-card primary">
+            <div class="stat-icon">👥</div>
+            <div class="stat-content">
+                <div class="stat-value">{{ total_users }}</div>
+                <div class="stat-label">Utilisateurs</div>
+            </div>
+        </div>
+
+        <div class="stat-card secondary">
+            <div class="stat-icon">🏪</div>
+            <div class="stat-content">
+                <div class="stat-value">{{ total_ateliers }}</div>
+                <div class="stat-label">Ateliers</div>
+            </div>
+        </div>
+
+        <div class="stat-card accent">
+            <div class="stat-icon">📋</div>
+            <div class="stat-content">
+                <div class="stat-value">{{ total_commandes }}</div>
+                <div class="stat-label">Commandes</div>
+            </div>
+        </div>
+
+        <div class="stat-card info">
+            <div class="stat-icon">💳</div>
+            <div class="stat-content">
+                <div class="stat-value">{{ total_transactions }}</div>
+                <div class="stat-label">Transactions</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Commandes Status -->
+    <div class="dashboard-section">
+        <h3>Statut des Commandes</h3>
+        <div class="status-grid">
+            <div class="status-item pending">
+                <span class="status-badge">⏳</span>
+                <div class="status-info">
+                    <div class="status-count">{{ commandes_en_attente }}</div>
+                    <div class="status-name">En attente</div>
+                </div>
+            </div>
+
+            <div class="status-item active">
+                <span class="status-badge">⚙️</span>
+                <div class="status-info">
+                    <div class="status-count">{{ commandes_en_cours }}</div>
+                    <div class="status-name">En cours</div>
+                </div>
+            </div>
+
+            <div class="status-item completed">
+                <span class="status-badge">✅</span>
+                <div class="status-info">
+                    <div class="status-count">{{ commandes_terminees }}</div>
+                    <div class="status-name">Terminées</div>
+                </div>
+            </div>
+
+            <div class="status-item finances">
+                <span class="status-badge">💰</span>
+                <div class="status-info">
+                    <div class="status-count">{{ total_avances|floatformat:0 }}</div>
+                    <div class="status-name">Avances collectées</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Production Status -->
+    <div class="dashboard-section">
+        <h3>État de la Production</h3>
+        <div class="production-grid">
+            <div class="production-item in-progress">
+                <div class="production-label">Étapes en cours</div>
+                <div class="production-count">{{ etapes_en_cours }}</div>
+            </div>
+
+            <div class="production-item completed">
+                <div class="production-label">Étapes terminées</div>
+                <div class="production-count">{{ etapes_terminees }}</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- User Categories -->
+    <div class="dashboard-section">
+        <h3>Répartition des Utilisateurs</h3>
+        <div class="users-grid">
+            <div class="user-category staff">
+                <div class="user-icon">🔑</div>
+                <div class="user-stats">
+                    <div class="user-count">{{ users_staff }}</div>
+                    <div class="user-role">Staff</div>
+                </div>
+            </div>
+
+            <div class="user-category employees">
+                <div class="user-icon">👔</div>
+                <div class="user-stats">
+                    <div class="user-count">{{ users_employes }}</div>
+                    <div class="user-role">Employés</div>
+                </div>
+            </div>
+
+            <div class="user-category clients">
+                <div class="user-icon">🛍️</div>
+                <div class="user-stats">
+                    <div class="user-count">{{ users_clients }}</div>
+                    <div class="user-role">Clients</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{{ block.super }}
+{% endblock %}
+
